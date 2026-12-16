@@ -22,7 +22,7 @@ jobs:
         password: ${{ secrets.DOCKER_IO_PASSWORD }}
     - uses: oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128 # v2.0.4
       with:
-        version: 1.4.0 # renovate: datasource=github-tags depName=oras-project/oras extractVersion='^v?(?<version>.*)$'
+        version: 1.5.0 # renovate: datasource=github-tags depName=oras-project/oras extractVersion='^v?(?<version>.*)$'
     - name: Push artifacthub-repo.yml to git.cryptic.systems
       run: |
         oras push git.cryptic.systems/volker.raschek/dcmerge:artifacthub.io \
